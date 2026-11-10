@@ -17,8 +17,8 @@ function About() {
               <p>Some resources I've been reading:</p>
               <ul>
                 <li><a href="https://arxiv.org/pdf/2608.23642" target="_blank" rel="noopener noreferrer">[Paper] AI Agents Push Humans Out of the Loop</a></li>
-                <li><a href="https://www.amazon.com/gp/product/B08R2KL3VY" target="_blank" rel="noopener noreferrer">[Book] The Dawn of Everything: A New History of Humanity by David Graeber and David Wengrow</a></li>
-                <li><a href="https://www.amazon.com/Alignment-Problem-Machine-Learning-Values-ebook/dp/B085T55LGK" target="_blank" rel="noopener noreferrer">[Book] The Alignment Problem: Machine Learning and Human Values by Brian Christian</a></li>
+                <li><a href="https://www.goodreads.com/book/show/56269264-the-dawn-of-everything" target="_blank" rel="noopener noreferrer">[Book] The Dawn of Everything: A New History of Humanity by David Graeber and David Wengrow</a></li>
+                <li><a href="https://www.goodreads.com/en/book/show/50489349-the-alignment-problem" target="_blank" rel="noopener noreferrer">[Book] The Alignment Problem: Machine Learning and Human Values by Brian Christian</a></li>
               </ul>
             </div>
             <br></br>

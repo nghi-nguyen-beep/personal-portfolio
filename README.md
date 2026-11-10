@@ -27,6 +27,10 @@ It correctly bundles React in production mode and optimizes the build for the be
 The build is minified and the filenames include the hashes.\
 Your app is ready to be deployed!
 
+The site's “Last updated” date is set automatically from the latest Git commit
+when you run `npm start` or `npm run build`. Run these commands from a Git
+checkout so the date can be determined.
+
 See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
 ### `npm run eject`

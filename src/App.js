@@ -9,6 +9,15 @@ import { AnimatePresence } from 'framer-motion';
 
 function App() {
   const location = useLocation();
+  const lastUpdated = process.env.REACT_APP_LAST_UPDATED;
+  const formattedLastUpdated = lastUpdated
+    ? new Intl.DateTimeFormat('en-US', {
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric',
+        timeZone: 'UTC',
+      }).format(new Date(`${lastUpdated}T00:00:00Z`))
+    : null;
 
   return (
     
@@ -29,9 +38,12 @@ function App() {
         </Routes>
         </AnimatePresence>
       <footer className="site-footer">
-        <p>
-          Last updated: <time dateTime="2026-11-05">November 5, 2026</time>
-        </p>
+        {lastUpdated && (
+          <p>
+            Last updated:{' '}
+            <time dateTime={lastUpdated}>{formattedLastUpdated}</time>
+          </p>
+        )}
       </footer>
     </div>
   );
