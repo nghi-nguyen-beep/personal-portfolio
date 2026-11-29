@@ -16,6 +16,7 @@ function About() {
               <h3>Currently thinking about AI Safety + HCI, in particular gradual disempowerment in the age of AI</h3>
               <p>Some resources I've been reading:</p>
               <ul>
+                <li><a href="https://arxiv.org/abs/2312.07413" target="_blank" rel="noopener noreferrer">[Paper] AI capabilities can be significantly improved without expensive retraining</a></li>
                 <li><a href="https://arxiv.org/pdf/2608.23642" target="_blank" rel="noopener noreferrer">[Paper] AI Agents Push Humans Out of the Loop</a></li>
                 <li><a href="https://www.goodreads.com/book/show/56269264-the-dawn-of-everything" target="_blank" rel="noopener noreferrer">[Book] The Dawn of Everything: A New History of Humanity by David Graeber and David Wengrow</a></li>
                 <li><a href="https://www.goodreads.com/en/book/show/50489349-the-alignment-problem" target="_blank" rel="noopener noreferrer">[Book] The Alignment Problem: Machine Learning and Human Values by Brian Christian</a></li>

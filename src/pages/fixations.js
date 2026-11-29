@@ -20,6 +20,11 @@ function Fixations() {
                 <li>"Empathy and compassion are evolved states of being. They require the mental capacity to step past our most primal urges of being fearful of the unknown." - <a href="https://www.youtube.com/watch?v=5uFwyPP5GOQ" target="_blank" rel="noopener noreferrer">Gov. Pritzker Commencement Address: Kindness is Intelligence</a></li>
                 <br></br>
                 <li>"The world is very different now. For man holds in his mortal hands the power to abolish all forms of human poverty and all forms of human life." - <a href="https://www.archives.gov/milestone-documents/president-john-f-kennedys-inaugural-address" target="_blank" rel="noopener noreferrer">John F. Kennedy's Inaugural Address</a></li>
+                <br></br>
+                <li>"We are, in short, motivated as much by internal as by external rewards." - <a href="https://www.goodreads.com/en/book/show/50489349-the-alignment-problem" target="_blank" rel="noopener noreferrer">Brian Christian, The Alignment Problem</a></li>
+                <br></br>
+                <li>"...it is precisely this knowledge of knowing what to look for in reaching the decision that is the special expertise people have." - <a href="https://www.goodreads.com/en/book/show/50489349-the-alignment-problem" target="_blank" rel="noopener noreferrer">Brian Christian, The Alignment Problem</a></li>
+
               </ul>
             <h4>Book Recommendations:</h4>
               <ul>
