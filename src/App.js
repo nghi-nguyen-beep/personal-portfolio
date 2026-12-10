@@ -5,6 +5,7 @@ import About from './pages/about';
 import Art from './pages/art';
 import Projects from './pages/projects';
 import Fixations from './pages/fixations';
+import Brainstorming from './pages/brainstorming';
 import { AnimatePresence } from 'framer-motion';
 
 function App() {
@@ -34,6 +35,7 @@ function App() {
           <Route path='/art' element={<Art/>} />
           <Route path='/projects' element={<Projects/>} />
           <Route path='/fixations' element={<Fixations/>} />
+          <Route path='/fixations/brainstorming' element={<Brainstorming/>} />
           <Route path="*" element={ <p>404 Error</p> } />
         </Routes>
         </AnimatePresence>

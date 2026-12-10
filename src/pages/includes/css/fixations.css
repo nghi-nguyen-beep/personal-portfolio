@@ -52,6 +52,135 @@
   overflow-wrap: anywhere;
 }
 
+.fixations-subpages {
+  width: min(100%, 65ch);
+  display: flex;
+  justify-content: center;
+  margin: 2.5rem auto 0;
+}
+
+.fixations-subpage-link {
+  color: #3256af;
+  font-weight: 700;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+.brainstorming-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  min-height: 100vh;
+  padding: 80px 1rem 3rem;
+}
+
+.brainstorming-content {
+  width: min(100%, 65ch);
+  color: #421919;
+}
+
+.brainstorming-header {
+  margin: 1.5rem 0 2.5rem;
+  text-align: center;
+}
+
+.brainstorming-subpages {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin: 2.5rem 0 0;
+}
+
+.brainstorming-back {
+  color: #3256af;
+  font-weight: 700;
+  text-underline-offset: 0.2em;
+}
+
+.brainstorming-title {
+  margin: 0;
+  font-size: clamp(1.75rem, 5vw, 2.25rem);
+  color: #3256af;
+}
+
+.brainstorming-description {
+  margin: 0.5rem auto 0;
+}
+
+.brainstorming-section-title {
+  margin: 0 0 1.25rem;
+  color: #3256af;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  text-align: center;
+}
+
+.brainstorming-ideas {
+  display: grid;
+  gap: 1.25rem;
+  padding: 0;
+  margin: 0 0 2.5rem;
+  list-style: none;
+}
+
+.brainstorming-idea {
+  padding: 0 0 1.25rem;
+  border-bottom: 1px solid rgba(66, 25, 25, 0.18);
+}
+
+.brainstorming-idea:last-child {
+  border-bottom: 0;
+}
+
+.brainstorming-idea a {
+  color: #3256af;
+  font-weight: 700;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+.brainstorming-idea p {
+  margin: 0.35rem 0 0;
+  line-height: 1.5;
+}
+
+.brainstorming-notes {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.brainstorming-notes label {
+  color: #3256af;
+  font-weight: 700;
+}
+
+.brainstorming-notes textarea {
+  width: 100%;
+  min-height: 260px;
+  box-sizing: border-box;
+  resize: vertical;
+  border: 1px solid rgba(66, 25, 25, 0.35);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.72);
+  color: #421919;
+  padding: 1rem;
+  font: inherit;
+  line-height: 1.6;
+}
+
+.brainstorming-notes textarea:focus {
+  outline: 2px solid rgba(50, 86, 175, 0.35);
+  outline-offset: 2px;
+}
+
+.brainstorming-status {
+  min-height: 1.25em;
+  margin: 0;
+  color: rgba(66, 25, 25, 0.72);
+  font-size: 0.875rem;
+}
+
 @media (max-width: 600px) {
   .fixations-main {
     padding-inline: 1rem;

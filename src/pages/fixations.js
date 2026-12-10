@@ -1,4 +1,5 @@
 import './includes/css/fixations.css';
+import { Link } from 'react-router-dom';
 import PageAnimate from '../components/PageAnimate';
 
 function Fixations() {
@@ -66,6 +67,11 @@ function Fixations() {
               </ul>
         </div>
       </div>
+      <nav className="fixations-subpages" aria-label="Fixations sections">
+          <Link className="fixations-subpage-link" to="/fixations/brainstorming">
+            Brainstorming <span aria-hidden="true">&#8594;</span>
+          </Link>
+      </nav>
     </div>
     </PageAnimate>
   );
