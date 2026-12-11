@@ -27,6 +27,12 @@ function Fixations() {
                 <li>"...it is precisely this knowledge of knowing what to look for in reaching the decision that is the special expertise people have." - <a href="https://www.goodreads.com/en/book/show/50489349-the-alignment-problem" target="_blank" rel="noopener noreferrer">Brian Christian, The Alignment Problem</a></li>
 
               </ul>
+            <h4>Videos:</h4>
+              <ul>
+                <li><a href="https://www.youtube.com/watch?v=yc4M935AcGU" target="_blank" rel="noopener noreferrer">Why Did Evolution Keep Autism?</a></li>
+                <li><a href="https://www.youtube.com/watch?v=j5v8D-alAKE&t=54s" target="_blank" rel="noopener noreferrer">This is why we can't have nice things</a></li>
+                <li><a href="https://www.youtube.com/watch?v=FCQS17qoM3c" target="_blank" rel="noopener noreferrer">I fact checked the literacy crisis</a></li>
+              </ul>
             <h4>Book Recommendations:</h4>
               <ul>
                 <li><a href="https://www.goodreads.com/en/book/show/18373.Flowers_for_Algernon">Flowers for Algernon by Daniel Keyes</a></li>
